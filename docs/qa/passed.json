@@ -1,0 +1,40 @@
+{
+  "androidApp/build/outputs/androidTest-results/connected/debug/TEST-DotkipQA(AVD) - 15.xml": [
+    "createClearAndScan"
+  ],
+  "shared/build/outputs/androidTest-results/connected/androidMain/TEST-DotkipQA(AVD) - 15.xml": [
+    "readRotatedAndBlank"
+  ],
+  "shared/build/test-results/iosSimulatorArm64Test/TEST-iosSimulatorArm64Test.app.dotkip.ModelTest.xml": [
+    "payloads[iosSimulatorArm64]",
+    "linkSafety[iosSimulatorArm64]",
+    "capacity[iosSimulatorArm64]",
+    "latestInputWinsAndErrorsRecover[iosSimulatorArm64]",
+    "oneResultPerSession[iosSimulatorArm64]"
+  ],
+  "shared/build/test-results/testAndroidHostTest/TEST-app.dotkip.ModelTest.xml": [
+    "capacity",
+    "latestInputWinsAndErrorsRecover",
+    "linkSafety",
+    "oneResultPerSession",
+    "payloads"
+  ],
+  "shared/build/test-results/testAndroidHostTest/TEST-app.dotkip.PngTest.xml": [
+    "exportedFilesRoundTrip"
+  ],
+  "Xcode iPhone": [
+    "DotkipTests.DotkipTests testImageReader",
+    "DotkipUITests.DotkipUITests testCreateAndScan"
+  ],
+  "Xcode iPad": [
+    "DotkipTests.DotkipTests testImageReader",
+    "DotkipUITests.DotkipUITests testCreateAndScan"
+  ],
+  "builds": [
+    "Android debug APK",
+    "Android release AAB (unsigned)",
+    "Android lint clean",
+    "iOS device Release (unsigned)",
+    "iOS simulator Debug"
+  ]
+}

@@ -1,0 +1,602 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		092ADA50E3671E9E9889822B /* DotkipUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F979FF308DCC41931F758224 /* DotkipUITests.swift */; };
+		172D62F3852ECC6D425F1FB8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F33D18CD5A510336E7174E2 /* Foundation.framework */; };
+		612DE473A56FE20BF3CDC3D9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F33D18CD5A510336E7174E2 /* Foundation.framework */; };
+		A79053E1B5D87ECBEEBC3C55 /* DotkipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3EF2E7466BEE0BC4AE302C /* DotkipApp.swift */; };
+		AC398512BEC7D2EEBD4EBAE8 /* Assets.xcassets in Sources */ = {isa = PBXBuildFile; fileRef = BC40993DC156485CCB64769F /* Assets.xcassets */; };
+		B96934CE4A0B1D34B4456ADF /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4D19E7A859A49323E0C40B70 /* ThirdPartyNotices.txt */; };
+		E9F51EAF4CD2F1089D6C150C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C8C2C7329219D6E11F590AFB /* PrivacyInfo.xcprivacy */; };
+		F02D61A3FC2113027B1A0C13 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F33D18CD5A510336E7174E2 /* Foundation.framework */; };
+		F2CDF4F6746FD29553B4A8E8 /* CameraController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF3FCA21D77722EB3313063 /* CameraController.swift */; };
+		F6E86A974AD98E897CC9C5DA /* DotkipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D5D3E16B3D11BDBBFA7304B /* DotkipTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3C0C76FDDF5A51853DAEA79E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 64B9B51B5250AA8767A79162 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8915F67531632E2A2DB626D4;
+			remoteInfo = Dotkip;
+		};
+		AA8D0BFA3FCD6D2160E84707 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 64B9B51B5250AA8767A79162 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8915F67531632E2A2DB626D4;
+			remoteInfo = Dotkip;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		067E38FFF0CA249055E59C6C /* DotkipUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DotkipUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D5D3E16B3D11BDBBFA7304B /* DotkipTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DotkipTests.swift; sourceTree = "<group>"; };
+		2F33D18CD5A510336E7174E2 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3C3EF2E7466BEE0BC4AE302C /* DotkipApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DotkipApp.swift; sourceTree = "<group>"; };
+		4C84B22A1048AF263B86B4E2 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4CF3FCA21D77722EB3313063 /* CameraController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CameraController.swift; sourceTree = "<group>"; };
+		4D19E7A859A49323E0C40B70 /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = ThirdPartyNotices.txt; path = ../androidApp/src/main/assets/ThirdPartyNotices.txt; sourceTree = "<group>"; };
+		5125D2C8FD678B81BA102FDE /* Dotkip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dotkip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8534647000F309055EA782A0 /* DotkipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DotkipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC40993DC156485CCB64769F /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C8C2C7329219D6E11F590AFB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F979FF308DCC41931F758224 /* DotkipUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DotkipUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1F55B969DA4D4246ABF800E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				172D62F3852ECC6D425F1FB8 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25E4981E33F0F30D4D3FBACA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				612DE473A56FE20BF3CDC3D9 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		63FED9F3AFB5FB7E4E40E65A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F02D61A3FC2113027B1A0C13 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2E48112660EE7F24B24183E6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6582DFAF62FAA7EED9F231E1 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6582DFAF62FAA7EED9F231E1 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				2F33D18CD5A510336E7174E2 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		CAE419C75FD55298DF0B269B /* Dotkip */ = {
+			isa = PBXGroup;
+			children = (
+				4C84B22A1048AF263B86B4E2 /* Info.plist */,
+				3C3EF2E7466BEE0BC4AE302C /* DotkipApp.swift */,
+				4CF3FCA21D77722EB3313063 /* CameraController.swift */,
+				BC40993DC156485CCB64769F /* Assets.xcassets */,
+				C8C2C7329219D6E11F590AFB /* PrivacyInfo.xcprivacy */,
+			);
+			name = Dotkip;
+			path = Dotkip;
+			sourceTree = "<group>";
+		};
+		E416B0EA81C2C52625582325 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5125D2C8FD678B81BA102FDE /* Dotkip.app */,
+				8534647000F309055EA782A0 /* DotkipTests.xctest */,
+				067E38FFF0CA249055E59C6C /* DotkipUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F309840D3178895D10EB2876 = {
+			isa = PBXGroup;
+			children = (
+				E416B0EA81C2C52625582325 /* Products */,
+				2E48112660EE7F24B24183E6 /* Frameworks */,
+				CAE419C75FD55298DF0B269B /* Dotkip */,
+				0D5D3E16B3D11BDBBFA7304B /* DotkipTests.swift */,
+				F979FF308DCC41931F758224 /* DotkipUITests.swift */,
+				4D19E7A859A49323E0C40B70 /* ThirdPartyNotices.txt */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8915F67531632E2A2DB626D4 /* Dotkip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FF7EF9C4661A078E1DC0064 /* Build configuration list for PBXNativeTarget "Dotkip" */;
+			buildPhases = (
+				CEDB67A33ABDD3A233785E40 /* Build shared Kotlin framework */,
+				DB0C7853A3266EA4F7396FA3 /* Sources */,
+				1F55B969DA4D4246ABF800E8 /* Frameworks */,
+				5A539D31AF0D3BAC862FD3A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Dotkip;
+			productName = Dotkip;
+			productReference = 5125D2C8FD678B81BA102FDE /* Dotkip.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E740A72FB998210BC79BCB4E /* DotkipTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 448B802A514B0EAB84C4182F /* Build configuration list for PBXNativeTarget "DotkipTests" */;
+			buildPhases = (
+				46BD9C1E63958D217B842625 /* Sources */,
+				25E4981E33F0F30D4D3FBACA /* Frameworks */,
+				6A0B6850F65D51714B882F7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				53F6E6F64D70F13F0384E52B /* PBXTargetDependency */,
+			);
+			name = DotkipTests;
+			productName = DotkipTests;
+			productReference = 8534647000F309055EA782A0 /* DotkipTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F3B13B499912AECD1E278843 /* DotkipUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7AD2DFB5AD7163D73E41D4C /* Build configuration list for PBXNativeTarget "DotkipUITests" */;
+			buildPhases = (
+				5593350D7AB3F41DC322EBB4 /* Sources */,
+				63FED9F3AFB5FB7E4E40E65A /* Frameworks */,
+				46ED9FA232478653D8C294F1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6FF7D028F21D423210869A0F /* PBXTargetDependency */,
+			);
+			name = DotkipUITests;
+			productName = DotkipUITests;
+			productReference = 067E38FFF0CA249055E59C6C /* DotkipUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		64B9B51B5250AA8767A79162 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 7E927C134FFB6D56F4F322DC /* Build configuration list for PBXProject "Dotkip" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F309840D3178895D10EB2876;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = E416B0EA81C2C52625582325 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8915F67531632E2A2DB626D4 /* Dotkip */,
+				E740A72FB998210BC79BCB4E /* DotkipTests */,
+				F3B13B499912AECD1E278843 /* DotkipUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		46ED9FA232478653D8C294F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A539D31AF0D3BAC862FD3A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9F51EAF4CD2F1089D6C150C /* PrivacyInfo.xcprivacy in Resources */,
+				B96934CE4A0B1D34B4456ADF /* ThirdPartyNotices.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A0B6850F65D51714B882F7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		CEDB67A33ABDD3A233785E40 /* Build shared Kotlin framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build shared Kotlin framework";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\ncd \"$SRCROOT/..\"\nif [ -z \"${JAVA_HOME:-}\" ] && [ -d \"/Applications/Android Studio.app/Contents/jbr/Contents/Home\" ]; then\n  export JAVA_HOME=\"/Applications/Android Studio.app/Contents/jbr/Contents/Home\"\nfi\n./gradlew :shared:embedAndSignAppleFrameworkForXcode\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		46BD9C1E63958D217B842625 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6E86A974AD98E897CC9C5DA /* DotkipTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5593350D7AB3F41DC322EBB4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				092ADA50E3671E9E9889822B /* DotkipUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB0C7853A3266EA4F7396FA3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A79053E1B5D87ECBEEBC3C55 /* DotkipApp.swift in Sources */,
+				F2CDF4F6746FD29553B4A8E8 /* CameraController.swift in Sources */,
+				AC398512BEC7D2EEBD4EBAE8 /* Assets.xcassets in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		53F6E6F64D70F13F0384E52B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Dotkip;
+			target = 8915F67531632E2A2DB626D4 /* Dotkip */;
+			targetProxy = AA8D0BFA3FCD6D2160E84707 /* PBXContainerItemProxy */;
+		};
+		6FF7D028F21D423210869A0F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Dotkip;
+			target = 8915F67531632E2A2DB626D4 /* Dotkip */;
+			targetProxy = 3C0C76FDDF5A51853DAEA79E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01E74DB33AF61F68706F6A77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		0B0872ACD88069628BEC8B99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = Launch;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				INFOPLIST_FILE = Dotkip/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					DotkipKit,
+					"-lsqlite3",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.dotkip;
+				PRODUCT_NAME = Dotkip;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		43D6241428982F33F5CD6B69 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.dotkip.DotkipTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dotkip.app/Dotkip";
+				TEST_TARGET_NAME = Dotkip;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5378B837C26B839D9B0F37ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.dotkip.DotkipUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Dotkip;
+			};
+			name = Debug;
+		};
+		B044FC316424A7FBAB004C52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.dotkip.DotkipTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Dotkip.app/Dotkip";
+				TEST_TARGET_NAME = Dotkip;
+			};
+			name = Debug;
+		};
+		B7A6D52CF7E249A7ECF26EF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C7C19FC8BECCB5C2EDBC1ED1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = Launch;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				INFOPLIST_FILE = Dotkip/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					DotkipKit,
+					"-lsqlite3",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.dotkip;
+				PRODUCT_NAME = Dotkip;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F816F677BFA0813E2CC6070D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				PRODUCT_BUNDLE_IDENTIFIER = app.dotkip.DotkipUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Dotkip;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		448B802A514B0EAB84C4182F /* Build configuration list for PBXNativeTarget "DotkipTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				43D6241428982F33F5CD6B69 /* Release */,
+				B044FC316424A7FBAB004C52 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4FF7EF9C4661A078E1DC0064 /* Build configuration list for PBXNativeTarget "Dotkip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B0872ACD88069628BEC8B99 /* Release */,
+				C7C19FC8BECCB5C2EDBC1ED1 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E927C134FFB6D56F4F322DC /* Build configuration list for PBXProject "Dotkip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7A6D52CF7E249A7ECF26EF8 /* Debug */,
+				01E74DB33AF61F68706F6A77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D7AD2DFB5AD7163D73E41D4C /* Build configuration list for PBXNativeTarget "DotkipUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F816F677BFA0813E2CC6070D /* Release */,
+				5378B837C26B839D9B0F37ED /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 64B9B51B5250AA8767A79162 /* Project object */;
+}

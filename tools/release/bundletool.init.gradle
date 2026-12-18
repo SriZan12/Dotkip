@@ -1,0 +1,19 @@
+// Reuse the exact bundletool and dependencies resolved by the Android plugin.
+gradle.afterProject { project ->
+    if (project.path == ':androidApp') {
+        project.tasks.register("bundletoolClasspath") {
+            def loader = project.plugins.getPlugin("com.android.application").class.classLoader
+            def output = project.rootProject.file("build/bundletool-classpath.txt")
+            doLast {
+                def paths = []
+                for (def current = loader; current != null; current = current.parent) {
+                    if (current instanceof URLClassLoader) {
+                        paths.addAll(current.getURLs().findAll { it.protocol == 'file' }.collect { new File(it.toURI()).absolutePath })
+                    }
+                }
+                output.parentFile.mkdirs()
+                output.text = paths.unique().join(File.pathSeparator)
+            }
+        }
+    }
+}

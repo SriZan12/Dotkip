@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Dotkip</string>
+    <color name="brand">#006E60</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/brand</item>
+        <item name="android:colorAccent">@color/brand</item>
+    </style>
+</resources>
